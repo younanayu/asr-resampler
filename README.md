@@ -1,4 +1,4 @@
-# AST Resampler
+# asr resampler
 
 High-precision audio resampling DLL designed specifically for real-time Automatic Speech Recognition (ASR).
 
