@@ -1,4 +1,4 @@
-# ast-resampler
+# asr-resampler
 
 A Windows x64 audio resampling DLL for automatic speech recognition (ASR). It converts streaming mono audio between sample rates, including 44.1 kHz or 48 kHz to 16 kHz.
 
