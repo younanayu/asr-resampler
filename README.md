@@ -1,6 +1,6 @@
-# asr resampler
+# ASR Resampler
 
-High-precision audio resampling DLL designed specifically for real-time Automatic Speech Recognition (ASR).
+High-precision native audio resampling DLL designed for real-time Automatic Speech Recognition (ASR).
 
 ## System Requirements
 
@@ -9,12 +9,12 @@ High-precision audio resampling DLL designed specifically for real-time Automati
 
 ## Technical Specifications
 
-- Language: Rust
+- Implementation: Rust
 - Architecture: Native 64-bit DLL
 - Interface: C ABI
 - Input sample rates: 44,100 Hz / 48,000 Hz
 - Output sample rate: 16,000 Hz
-- Audio format: 32-bit floating-point PCM
+- Audio format: 32-bit floating-point mono PCM
 - Filter: Linear-phase polyphase FIR
 - Filter design: Kaiser-windowed sinc
 - Filter length: 611 taps (48 kHz → 16 kHz)
@@ -22,12 +22,12 @@ High-precision audio resampling DLL designed specifically for real-time Automati
 - Stopband: 8,000 Hz and above
 - Target stopband attenuation: 135 dB
 - Intrinsic filter latency: Approximately 6.35 ms
-- FIR computational workload: Approximately 19.7 MFLOPS per mono channel (48 kHz → 16 kHz)
+- FIR computational workload: Approximately 19.7 MFLOPS (48 kHz → 16 kHz)
 - Waveform agreement with SoXR HQ: Approximately 82 dB SNR in a speech-audio comparison
 
 ## Features
 
-- Hardware-accelerated AVX2/FMA processing
+- AVX2/FMA SIMD acceleration
 - Four independent SIMD accumulators
 - Double-precision filter coefficient generation
 - Optimized single-precision FIR processing
@@ -37,8 +37,6 @@ High-precision audio resampling DLL designed specifically for real-time Automati
 - Automatic filter delay compensation
 - End-of-stream flushing
 - Resampler state reset
-- Stereo and multichannel downmixing
-- 16 kHz passthrough
 - No SoXR dependency
 - No Python runtime required
 - No GPU required
@@ -48,7 +46,10 @@ High-precision audio resampling DLL designed specifically for real-time Automati
 - `resample.dll`
 - `resample.h`
 
-## licence
-- Free to use, integrate, and redistribute, including for commercial purposes. No permission required.
+## Developer
 
+**kei**
 
+## License
+
+**Free to use, integrate, and redistribute, including for commercial purposes. No permission required.**
