@@ -48,7 +48,7 @@ High-precision audio resampling DLL designed specifically for real-time Automati
 - `resample.dll`
 - `resample.h`
 
-## lisence
+## licence
 - Free to use, integrate, and redistribute, including for commercial purposes. No permission required.
 
 
